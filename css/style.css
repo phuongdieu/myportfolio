@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'SegoeUI', sans-serif; line-height: 1.6; background: #ffffff; }
+nav { background: #000000; padding: 1rem; text-align: center; }
+nav a { color: rgb(255, 255, 255); margin: 0 1rem; text-decoration: none; }
+header { text-align: center; padding: 4rem 2rem; background: #c91616; color: rgb(255, 255, 255); }
+section { padding: 3rem; max-width: 800px; margin: 0 auto; }
+.project { background: rgba(107, 98, 98, 0.466); padding: 2rem; margin: 1rem 0; border-radius: 8px; box-shadow: 0 2px 10px rgb(255, 255, 255); }
+.developer-image {
+    text-align: center;
+    margin-top: 10px;
+}
+.developer-image img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
